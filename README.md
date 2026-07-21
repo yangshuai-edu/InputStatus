@@ -25,12 +25,10 @@ Software for English and Chinese language and case sensitivity prompts
 Windows 11 可能会把新安装程序的托盘图标自动放进任务栏右侧的“隐藏的图标”区域，
 这是系统的任务栏偏好。新版首次启动会显示驻留提示，设置窗口本身也带有独立任务栏图标。
 
-## 构建
+## 说明
+agnet自动编译制作的软件，如有bug请大家谅解，软件分块压缩了，全部下载后，解压即可。
 
-```powershell
-dotnet build -c Release
-dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true
-```
+
 
 发布目录默认为 `bin/Release/net8.0-windows/win-x64/publish/`。
 
